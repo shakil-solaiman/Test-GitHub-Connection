@@ -1,0 +1,29 @@
+Git Commands:
+
+Clear
+Git config --version
+Git config --global user.name "solaiman-shakil"
+Git config --global user.email "solaimanshakil56@gmail.com"
+Git config --list
+Git config user.name
+Git config user.email
+Git config --local --list
+Git config --system --list
+Git config --global --list
+Git config --global --unset user.name
+Git config --global --unset user.email
+ls
+ls -a
+cd ~
+mk dir
+cd ..
+cd .ssh /desktop
+code id_rsa.pub
+git clone git@github.com:shakil-solaiman/Test-GitHub-Connection.git
+pwd ## Present working directory
+start file_one.txt
+nano file_one.txt
+code file_one.txt
+Git init
+Git add file-one.txt
+Git add .
